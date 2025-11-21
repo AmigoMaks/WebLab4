@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Прайс-лист Меблів</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+        }
+        th {
+            background-color: #e0e0e0;
+        }
+        .row-header {
+            background-color: #f9f9f9;
+            font-weight: bold;
+            width: 50px;
+            vertical-align: middle;
+            text-align: center;
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+        .data {
+            text-align: left;
+            padding-left: 10px;
+        }
+        td.data:nth-child(n+5) { 
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <table border="1" frame="box" rules="all" bgcolor="#ffffff" cellpadding="5">
+        
+        <caption lang="uk" style="font-weight: bold; padding: 10px; font-size: 20px; color: #333;">
+            Каталог меблевої продукції 2025
+        </caption>
+
+        <colgroup width="5%" id="col-1"></colgroup>
+        <colgroup width="14%" id="col-2"></colgroup>
+        <colgroup width="22%" id="col-3"></colgroup>
+        <colgroup width="12%" id="col-4"></colgroup> <colgroup width="6%" id="col-5"></colgroup>
+        <colgroup width="6%" id="col-6"></colgroup>
+        <colgroup width="6%" id="col-7"></colgroup>
+        <colgroup width="4%" id="col-8"></colgroup>
+        <colgroup width="9%" id="col-9"></colgroup>
+
+        <tbody lang="uk" char="." charoff="2">
+            
+            <tr style="background-color: #dcdcdc;" dir="ltr" align="center" char=".">
+                <th rowspan="3" class="header-main" title="Категорія товару">Категорія</th>
+                <th rowspan="3" class="header-main" title="Назва виробу">Назва товару</th>
+                <th rowspan="3" class="header-main" title="Матеріал виготовлення">Матеріал</th>
+                <th colspan="5" class="header-sub" title="Технічні характеристики">Характеристики</th>
+                <th rowspan="3" class="header-main" title="Вартість у гривнях">Ціна (грн)</th>
+            </tr>
+
+            <tr align="center" style="background-color: #eaeaea;">
+                <th rowspan="2">Колір</th>
+                <th colspan="4">Габарити (см) / Вага</th>
+            </tr>
+
+            <tr align="center" style="background-color: #eaeaea;">
+                <th>Вис.</th><th>Шир.</th><th>Глиб.</th><th>Вага (кг)</th>
+            </tr>
+
+            <tr>
+                <th rowspan="3" class="row-header" title="М'які меблі">М'ЯКІ МЕБЛІ</th> 
+                
+                <td abbr="Sofa-1" id="st-1" class="data">Диван "Комфорт"</td>
+                <td class="data">Велюр / Дерево</td>
+                <td class="data">Сірий графіт</td>
+                <td class="data">90</td>
+                <td class="data">220</td>
+                <td class="data">100</td>
+                <td class="data">65</td>
+                <td class="data">15 400</td>
+            </tr>
+            <tr>
+                <td class="data">Крісло "Релакс"</td>
+                <td class="data">Еко-шкіра</td>
+                <td class="data">Коричневий</td>
+                <td class="data">105</td>
+                <td class="data">90</td>
+                <td class="data">85</td>
+                <td class="data">25</td>
+                <td class="data">6 800</td>
+            </tr>
+            <tr>
+                <td class="data">Пуф "Куб"</td>
+                <td class="data">Текстиль</td>
+                <td class="data">Жовтий</td>
+                <td colspan="4" class="data" style="text-align: center; font-style: italic;">Компактний, з нішею для зберігання</td>
+                <td class="data">1 200</td>
+            </tr>
+        </tbody>
+
+        <tbody char="," id="body-part-2">
+            
+            <tr>
+                <th rowspan="3" class="row-header" title="Кухонні меблі">КУХНЯ</th> 
+                
+                <td abbr="Table-1" id="st-2" class="data">Стіл обідній "Лофт"</td>
+                <td class="data">Дуб масив / Метал</td>
+                <td class="data">Натуральний</td>
+                <td class="data">75</td>
+                <td class="data">160</td>
+                <td class="data">90</td>
+                <td class="data">40</td>
+                <td class="data">8 500</td>
+            </tr>
+            <tr>
+                <td class="data">Стілець "Модерн"</td>
+                <td class="data">Пластик / Бук</td>
+                <td class="data">Білий</td>
+                <td class="data">82</td>
+                <td class="data">46</td>
+                <td class="data">50</td>
+                <td class="data">4</td>
+                <td class="data">1 100</td>
+            </tr>
+            <tr>
+                <td class="data">Табурет барний</td>
+                <td class="data">Метал / Шкірзам</td>
+                <td class="data">Чорний мат</td>
+                <td colspan="4" class="data" style="text-align: center; font-style: italic;">Регульована висота (60-80 см)</td>
+                <td class="data">2 300</td>
+            </tr>
+
+            <tr>
+                <th rowspan="3" class="row-header" title="Корпусні меблі">ШАФИ</th> 
+                
+                <td abbr="Wardrobe-1" id="st-3" class="data">Шафа-купе "Еліт"</td>
+                <td class="data">ДСП / Дзеркало</td>
+                <td class="data">Венге</td>
+                <td class="data">240</td>
+                <td class="data">180</td>
+                <td class="data">60</td>
+                <td class="data">90</td>
+                <td class="data">12 000</td>
+            </tr>
+            <tr>
+                <td class="data">Комод "Сканді"</td>
+                <td class="data">МДФ фарбований</td>
+                <td class="data">Білий / Дуб</td>
+                <td class="data">90</td>
+                <td class="data">100</td>
+                <td class="data">45</td>
+                <td class="data">35</td>
+                <td class="data">4 500</td>
+            </tr>
+            <tr>
+                <td class="data">Тумба приліжкова</td>
+                <td class="data">Ламіноване ДСП</td>
+                <td class="data">Сонома</td>
+                <td colspan="4" class="data" style="text-align: center; font-style: italic;">Дві шухляди, телескопічні направляючі</td>
+                <td class="data">950</td>
+            </tr>
+
+            <tr>
+                <th rowspan="3" class="row-header" title="Офіс">ОФІС</th> 
+                
+                <td abbr="Desk-1" id="st-4" class="data">Стіл комп'ютерний</td>
+                <td class="data">ДСП 18мм</td>
+                <td class="data">Антрацит</td>
+                <td class="data">75</td>
+                <td class="data">140</td>
+                <td class="data">70</td>
+                <td class="data">28</td>
+                <td class="data">3 200</td>
+            </tr>
+            <tr>
+                <td class="data">Крісло керівника</td>
+                <td class="data">Шкіра / Хром</td>
+                <td class="data">Чорний</td>
+                <td class="data">120</td>
+                <td class="data">65</td>
+                <td class="data">65</td>
+                <td class="data">18</td>
+                <td class="data">9 900</td>
+            </tr>
+            <tr>
+                <td class="data">Стелаж для паперів</td>
+                <td class="data">Металевий профіль</td>
+                <td class="data">Сірий</td>
+                <td colspan="4" class="data" style="text-align: center; font-style: italic;">5 відкритих полиць, навантаження до 100 кг</td>
+                <td class="data">2 150</td>
+            </tr>
+
+            <tr align="center" style="background-color: #fefefe;">
+                <td></td>
+                <td abbr="" class="footer" style="text-align: right; font-weight:bold;">РАЗОМ:</td> 
+                <td></td><td></td><td></td><td></td><td></td><td></td>
+                <td style="font-weight: bold; background-color: #eee;">68 000</td>
+            </tr>
+             <tr align="center" style="background-color: #fefefe;">
+                <td colspan="4" class="footer" style="text-align: left; font-size: 0.9em; color: #555;">
+                    * Ціни вказані з урахуванням ПДВ. Доставка не включена у вартість.
+                </td>
+                <td></td><td></td><td></td><td></td><td></td>
+            </tr>
+
+        </tbody>
+    </table>
+
+</body>
+</html>
